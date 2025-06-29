@@ -56,6 +56,8 @@ const (
 	SRTO_PEERIDLETIMEO      = C.SRTO_PEERIDLETIMEO
 	SRTO_PACKETFILTER       = C.SRTO_PACKETFILTER
 	SRTO_STATE              = C.SRTO_STATE
+	// Group-specific options (if available)
+	// SRTO_GROUPWEIGHT would be defined here if available in the SRT version
 )
 
 type socketOption struct {
